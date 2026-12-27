@@ -1,0 +1,1 @@
+<?php get_header(); sk_intro('Страница не найдена','Возможно, она была перемещена.'); ?><div class="wrap page-content"><a class="btn" href="<?php echo esc_url(home_url('/')); ?>">На главную →</a></div><?php get_footer(); ?>

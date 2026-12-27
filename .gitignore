@@ -1,0 +1,5 @@
+node_modules/
+.wp-playground/
+*.log
+__pycache__/
+.env
